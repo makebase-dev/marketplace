@@ -4,7 +4,8 @@
 
 1. Gather the design: read the code or markup, view the screenshot, or render
    the page. When you can render it, check it at the project's Storybook
-   viewports, or at 390 px and 1280 px wide when it has none.
+   viewports, or at 360 px, 390 px and 1280 px wide when it has none. For a
+   screen people work in, run `work-screen-checks.md` as well.
 2. Write each screen's primary task in one sentence. Audit against it.
 3. Walk the checklist below against the rules in `ux-laws.md`. Note each
    finding with its location.
@@ -41,11 +42,22 @@
 - Advanced options tucked away; nothing needed for the main task hidden.
 - Targets large enough and spaced; primary actions within easy reach;
   destructive actions separated.
-- Common patterns used for navigation, forms and icons.
+- Common patterns used for navigation, forms and icons: each control works
+  like one in the apps this audience uses daily, and the app has one version
+  of each (`work-screen-checks.md`, home-made controls).
+- On a phone: six or more rows on the first screen, the daily action without
+  scrolling, a title and back on every page, the same tabs at every width
+  (`work-screen-checks.md`).
+- Type steps really differ: no single size and weight carries most of the
+  text.
+- Numbers the user reads are not styled as controls.
+- An action leaves the user where they were: scroll, filters and search
+  kept; the result at the bottom, with Undo when it can be reversed.
 - Inputs forgiving of format, whitespace, case and digit script; data filled
   in or inferred where possible.
 - No element, field or step that could be removed.
 - Fast responses, or loading and progress shown; skeletons for content loads.
+  Checked with the connection slowed and with a failed request.
 - Every state present: hover, focus, active, disabled, loading, empty, error,
   success.
 - Errors say what happened and how to fix it, next to the cause.
@@ -53,7 +65,7 @@
 - The success state has a clear confirmation and next step.
 - Visual polish consistent: spacing scale, alignment, radii, type scale.
 - Right-to-left pages mirrored, as `ux-laws.md` describes.
-- Counts have units, breakdowns add up, one word per concept, docs match the page (`consistency.md`).
+- Counts have units, breakdowns add up, one word per concept, one date and time format, no routes or ids shown, docs match the page (`consistency.md`).
 - No pressure patterns in products for minors or learners (`consistency.md`, persuasive design).
 - Motion has a purpose and respects reduced motion (`motion-checks.md`).
 - No decoration, layout or wording that is there by default, and no figure without a source (`generated-look-checks.md`).

@@ -1,6 +1,6 @@
 # Generated-look checks
 
-Twenty habits that make a page read as machine-made. Run these on every marketing page, landing page and hero, and on any screen the user says looks generated or generic. The fix for each one is in the `ui-craft` skill's `references/generated-look.md`.
+Twenty-three habits that make a page read as machine-made. Run these on every marketing page, landing page and hero, and on any screen the user says looks generated or generic. The fix for each one is in the `ui-craft` skill's `references/generated-look.md`.
 
 ## Decoration
 
@@ -11,6 +11,9 @@ Twenty habits that make a page read as machine-made. Run these on every marketin
 - [ ] No coloured left border on cards, notes or quotes.
 - [ ] The display typeface has a reason from the product. Instrument Serif with no reason is a finding.
 - [ ] The background colour has a reason from the product. Cream or warm off-white with no reason is a finding.
+- [ ] No gradient as the background of a share card or a hero where a photo of the product's world exists.
+- [ ] No illustration or badge drawn from simple geometric shapes; photos are cropped, exposed and measured for text contrast.
+- [ ] Variants of a card are not one template with the background swapped.
 
 ## Layout
 

@@ -25,7 +25,9 @@ Leading fixed-size tile (40 px, subject glyph) so every title starts at the same
 
 ## Rows with details
 
-Put details **under** the name, not at the end of the row. Anything at the end steals width and wraps the details onto three lines. The end holds only a chevron.
+Put details **under** the name, not at the end of the row. Anything at the end steals width and wraps the details onto three lines. The end holds only a chevron, or one main action and one ⋮ on a work list (`work-screens.md`).
+
+Steps of a flow on a row: a line of named steps, done ones ticked, the current one bold with its number, later ones grey. On a narrow phone only the current step keeps its name.
 
 ## Groups
 
@@ -49,6 +51,7 @@ Rejected after owner review: a four-level colour legend (needs memorising) and o
 
 ## Screen-level
 
+- For lists people work through, navigation, filters and desktop width, read `work-screens.md`.
 - One primary action per screen, in the thumb zone; the rest secondary or quiet.
 - Larger screens show the same content as phones, never more game numbers or extra sections; they use space with master-detail, side panels and wider grids.
 - Labels describe practice, not ability ("Practised", not "Weak").

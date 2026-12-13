@@ -31,7 +31,7 @@
 | Law | Rule |
 |---|---|
 | Fitts's law | Make important targets large and near where the user's pointer, thumb or attention already is. Make touch targets at least 44 by 44 CSS px with space between them; the WCAG pass or fail check stays at 24 by 24, as `wcag22-aa.md` says. Put destructive actions away from the primary action. Make a whole row or card clickable when it acts as one link |
-| Jakob's law | Follow common conventions: logo at the start of the header links home, search at the top, cart at the top end, standard icons and form patterns |
+| Jakob's law | Follow common conventions: logo at the start of the header links home, search at the top, cart at the top end, standard icons and form patterns. In an app, copy the apps this audience opens every day: their list row, multi-select, bottom sheet, top bar, snackbar with Undo, map controls |
 | Tesler's law | Make the system absorb complexity it cannot remove: format input as it is typed, infer what it can, such as country from a phone code, and pre-fill known data |
 | Postel's law | Accept input in any reasonable form: phone numbers with or without spaces, extra whitespace, several date formats, Arabic or Latin digits. Normalise it on save. Show errors that help, never ones that blame |
 | Occam's razor | Remove every element, step, field and word that does not serve the task. Ask of each field: is it required now? |

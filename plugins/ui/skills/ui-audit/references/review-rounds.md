@@ -10,6 +10,8 @@ An auditor who knows the earlier findings tends to confirm them. When the user a
 
 Expect the findings to move from WCAG failures (rounds 1-2) to consistency (3-4) to hierarchy and use of space (5-7). After that, switch to `component-audit.md`.
 
+Rounds on a prototype do not find what daily use finds. On an app in use, run `work-screen-checks.md` in the first round, and its "Whole-app audit" when the owner's complaint is about the whole app.
+
 ## Verify fixes and check for regressions
 
 Fixes introduce new bugs (an isolation helper that rewrote attributes; a heading change that collapsed a layout). After applying fixes:
@@ -17,4 +19,6 @@ Fixes introduce new bugs (an isolation helper that rewrote attributes; a heading
 - Re-run `page-check.md` in every theme and direction on the changed screens.
 - Re-test each fixed finding in the state where it was found.
 - Look at the neighbouring components the fix touched.
+- Repeat the fixed action several times in a row; a fix that saves in place can add listeners on every save.
+- Check the other width: a phone fix at 1280 px, a desktop fix at 360 px.
 - In the report, add a "Fixes verified" section: each finding, fixed or not, and any regression found.

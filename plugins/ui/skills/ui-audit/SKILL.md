@@ -1,6 +1,6 @@
 ---
 name: ui-audit
-description: "Audit web UI for accessibility (WCAG 2.2 AA) and usability (UX laws such as Fitts, Hick, proximity), from a live page, a screenshot or code: pages, flows and single components, dark themes, right-to-left pages, motion, content consistency, and the habits that make a page look generated, including blind repeated review rounds. Use when reviewing a page, screen, component or flow, or when checking a new screen against the laws."
+description: "Audit web UI for accessibility (WCAG 2.2 AA) and usability (UX laws such as Fitts, Hick, proximity), from a live page, a screenshot or code: pages, flows and single components, admin and work screens on a phone (density, type steps, navigation, home-made controls, slow and failing actions), dark themes, right-to-left pages, motion, content consistency, and the habits that make a page look generated, including blind repeated review rounds and a whole-app audit split by area. Use when reviewing a page, screen, component or flow, when an app is hard to use on a phone, or when checking a new screen against the laws."
 ---
 
 # UI audit
@@ -17,6 +17,8 @@ Several rows usually match; read all of them.
 | Opening the page, screenshots, or auditing without a browser | `references/browser.md` |
 | Any rendered audit (always, with or without an automated checker) | `references/page-check.md` |
 | Auditing components rather than whole pages | `references/component-audit.md` |
+| A list, admin or work screen, any screen used on a phone every day, or the user says the app is hard to use, chaotic or not user friendly | `references/work-screen-checks.md` |
+| The whole app, or "audit everything" | `references/work-screen-checks.md` "Whole-app audit" |
 | The page has a dark theme | `references/dark-theme-checks.md` |
 | The page is offered in a right-to-left language, or mixes languages | `references/rtl-checks.md` |
 | The page animates anything | `references/motion-checks.md` |
@@ -40,6 +42,10 @@ Several rows usually match; read all of them.
   or code you were given, as `references/browser.md` "Without browser tools"
   says.
 - Find the screen's primary task: who uses it and what counts as done.
+- Find the device and the apps the users live in. They set the patterns a
+  control should copy.
+- Audit with the real amount of data, and as the least-privileged member as
+  well as the owner.
 - Use local, staging or a preview URL. Never submit a form or place an order
   on a production site.
 
@@ -57,7 +63,9 @@ Several rows usually match; read all of them.
 ## Always
 
 - Prefer the built-in HTML element (`button`, `select`, `input type="date"`,
-  checkbox, `dialog`) over ARIA on a `div` or a hand-built control.
+  checkbox, `dialog`) over ARIA on a `div` or a hand-built control. A themed
+  picker the owner asked for is not a finding when it is one family across
+  the app, keeps the keys of its pattern and accepts typed input.
 - Fix within the existing design system. Never invent new styles, colours or
   spacing values.
 - For a right-to-left page, check the layout mirrored: reading order,
@@ -65,6 +73,11 @@ Several rows usually match; read all of them.
   from the right.
 - When asked only to audit, report findings and change no code. Apply fixes
   only when the user asks, highest severity first.
+- Trace each finding to its cause in the code or the tokens, with the file
+  and line. "The chevron jumps" is a symptom; "the header may wrap" is the
+  finding.
+- A finding on one screen is checked on every screen with the same pattern,
+  and reported once with the list of screens.
 
 ## Stop and ask
 

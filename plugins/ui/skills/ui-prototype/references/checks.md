@@ -25,8 +25,13 @@ JSON.stringify({...out,h1:document.querySelectorAll('h1').length,bdi:document.qu
 
 ## Manual sweep
 
-- Widths 375, 820, 1280 (and 1920 for side-by-side reading); dark and light; every language.
+- Widths 360 or 375, 820, 1280 (and 1920 for side-by-side reading); dark and light; every language.
+- Work screens: the measures in `ui-audit` `work-screen-checks.md` (rows on the first screen, type steps, bars, row height, page length).
+- Slow the connection and fail a request: loading, error with Retry, offline and empty states all show.
+- After each action: scroll, filters and search unchanged; Undo offered when it can be reversed.
+- The same action five times, then each menu and sheet once: one copy opens, an outside tap closes it.
 - Keyboard: Tab order, radios with arrows, sheets trap and close on Esc, focus returns.
 - Reduced motion on: nothing moves, fades remain, the timer still updates.
 - First visit with storage cleared; a full task flow; a timed flow to the end.
 - Console: no errors.
+- Not checkable here: gestures, long-press and the installed app. List them for the owner to try on a phone.

@@ -1,6 +1,6 @@
 # The generated look
 
-Twenty habits that make a page read as machine-made. Each one is a default: the page has it because nobody chose otherwise.
+Twenty-three habits that make a page read as machine-made. Each one is a default: the page has it because nobody chose otherwise.
 
 - Use one only when the brief asks for it, or when you can give the reason this product needs it.
 - One of them alone is a choice. Three or more on one page read as a template: remove them until the remaining ones have a reason.
@@ -16,6 +16,9 @@ Twenty habits that make a page read as machine-made. Each one is a default: the 
 | A coloured left border on a card, a note or a quote | Mark a callout with its heading and its place on the page. Keep an edge marker for the selected state |
 | Instrument Serif, or another display serif chosen because it is in fashion | Choose the typeface from the product's world, and say why it fits |
 | A cream or warm off-white background by default | Take the background from the product's colour world. Plain white is a valid choice |
+| A gradient as the background of a share card or a hero | A photo from the product's world, processed as `imagery.md` says, or a flat colour |
+| An illustration or badge drawn from scratch with simple geometric shapes | The owner's photos, an icon from the set, or art built from researched references on one construction (`imagery.md`) |
+| The same template with only the background swapped between variants | Build each variant around its image: colours and layout taken from it |
 
 ## Layout
 

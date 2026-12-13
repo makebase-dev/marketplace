@@ -9,6 +9,10 @@ Review rounds repeatedly found these; check them in every UX audit.
 - [ ] The same item shows the same labels and status on every screen.
 - [ ] Previews reflect their own controls (a toggle that is off is not shown in the preview).
 - [ ] Sample data is internally consistent (a streak of 12 matches the calendar it sits on).
+- [ ] One date format and one time format on every screen; the day comes from the users' time zone, not UTC.
+- [ ] No route, id, code or field name shown to users; a log entry reads as a sentence.
+- [ ] A zero reads as words ("no streak yet"), and an option with a count of 0 is not offered as a filter.
+- [ ] A page never states something as current when its data is missing.
 
 ## Language
 
@@ -28,7 +32,9 @@ Report drift as a Minor UX finding, with the file and line to change.
 
 ## Persuasive design (products for minors, learners or health)
 
-- [ ] No leaderboards or public ranks, no hearts or lives, no guilt notifications, no countdown to losing a streak.
+- [ ] No ranked leaderboard, no hearts or lives, no guilt notifications, no countdown to losing a streak.
+- [ ] A public board or tier ladder the owner asked for is not a finding when: only people above a floor appear, nobody is shown as last, order inside a tier is not a ranking, tier names fit the audience's culture, each tier says what it takes, and the streak forgives a missed day.
+- [ ] Children's names are published only as the owner has agreed with parents.
 - [ ] Streaks forgive missed days; progress that drops shows its reason.
 - [ ] Rewards tie to learning or real progress, not time on site; no random rewards.
 - [ ] Timers and countdowns are optional or calm, and say plainly when a date is unknown or cancelled.

@@ -18,14 +18,16 @@ A real responsive app that the build team copies, kept beside the tokens (e.g. `
 - **Root attributes** set on every render: `lang`, `dir`, `data-theme` (absent for "system"), `data-motion="reduce"`, document title per screen.
 - **Event delegation** with `data-act` attributes on `#app` and on the open sheet; native inputs fire `change` handlers; focus restored to the control after re-render.
 - **Sheets** appended to `body`: scrim + `role="dialog" aria-modal`, `#app.inert = true`, focus into the sheet, Tab trap, Esc closes, closing animation then remove and return focus. Bottom sheet below 600 px, centred dialog above.
-- **Toasts** with `role="status"`, one at a time, 4 s.
+- **Toasts** with `role="status"`, one at a time, 4 s; 8 s with an Undo button after a reversible action.
+- **Waiting**: a thin top bar after 150 ms for navigation and filters, a ring on the tapped button for a save; a demo switch that delays and fails requests so the states can be seen.
+- **Lists** hold the number of rows production will have; an action updates only what changed and keeps scroll, filters and search.
 - **Motion** from tokens: press scale, `@starting-style` entrances, ring `stroke-dashoffset` from the last value seen (stored per ring), once-a-day brand moment flagged in state, milestone card with spring keyframes, a linear CSS timer animation paused with `animation-play-state`.
 - **Timers** with `setInterval` once per second updating minute-level text, notices, and auto-finish; a demo "skip ahead" control inside the pause sheet for testing.
 - **i18n**: `T()` returns the dictionary for the current language; numbers formatted with `Intl` and Latin digits where the market expects them; mixed-direction runs isolated on text nodes.
 
 ## Screens to cover
 
-First visit (language, then a grouped choice with nothing preselected), Home, the main browse screen (grouped cards, master-detail on large screens), search and filters (sheet on phone, side panel on desktop), the core task screen (content, reveal, self-marking, feedback with Undo, next), any timed mode (start, pause once, finish and leave with confirmation), progress and settings (language, section, theme, motion, goal), share.
+Every screen in its loading, empty, failed and offline state. First visit (language, then a grouped choice with nothing preselected), Home, the main browse screen (grouped cards, master-detail on large screens), search and filters (sheet on phone, side panel on desktop), the core task screen (content, reveal, self-marking, feedback with Undo, next), any timed mode (start, pause once, finish and leave with confirmation), progress and settings (language, section, theme, motion, goal), share.
 
 ## Testing it
 

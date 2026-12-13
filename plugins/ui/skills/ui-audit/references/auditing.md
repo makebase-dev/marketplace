@@ -10,7 +10,10 @@ evidence for every finding and an honest list of what was not checked.
 - A full site: the pages the user names, or else the home page and one page
   of each template.
 - Include the states users reach but demos skip: open menus, errors, empty
-  and loading.
+  and loading. Force them: slow the connection and fail a request
+  (`work-screen-checks.md`).
+- Use the real amount of data, and sign in as the least-privileged member
+  as well as the owner.
 
 ## Passes, in order
 
@@ -53,7 +56,8 @@ Use the first of these that defines viewports and themes:
 1. The project's Storybook configuration.
 2. `architecture-docs/cross-cutting/design-system.md`.
 3. Default: 375, 820, 1280 and 1920 px wide (phone, tablet upright, laptop,
-   large desktop), in every theme the app has.
+   large desktop), in every theme the app has. Add 360 px when the audience
+   is mostly on Android phones.
 
 A site offered in both a left-to-right and a right-to-left language gets each
 viewport in both directions. Keep screenshots in the session's scratchpad
